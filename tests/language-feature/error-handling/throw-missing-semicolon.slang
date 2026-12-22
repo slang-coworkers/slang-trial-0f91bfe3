@@ -13,7 +13,8 @@ int f(int n) throws MyError
     if (n < 0) throw MyError.Negative // missing ';'
 
     return n;
+    /*CHECK:
+    ^^^^^^ unexpected token
+    ^^^^^^ unexpected identifier, expected ';'
+    */
 }
-/*CHECK:
-unexpected identifier, expected ';'
-*/
